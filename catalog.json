@@ -2,20 +2,5 @@
   "version": 1,
   "categories": [],
   "packs": [],
-  "gifs": [
-    {
-      "id": "remote_gif_1797777999565",
-      "folderName": "gifs",
-      "fileName": "gif_1797777999565.gif",
-      "repoPath": "gifs\/gif_1797777999565.gif",
-      "title": "a word",
-      "moodTag": "Romance",
-      "emojis": [
-        "😍"
-      ],
-      "keywords": [],
-      "isPopular": false,
-      "displayOrder": -1
-    }
-  ]
+  "gifs": []
 }
