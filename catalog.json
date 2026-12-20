@@ -3,31 +3,6 @@
   "categories": [],
   "packs": [
     {
-      "identifier": "pack_love_with_love_1797769611075",
-      "categoryId": "cat_love_1797769611075",
-      "name": "Love with Love",
-      "publisher": "Sticker Mint",
-      "tagline": "New stickers pack",
-      "trayIconFile": "tray.png",
-      "trayRepoPath": "stickers\/pack_love_with_love_1797769611075\/tray.png",
-      "imageDataVersion": "1",
-      "isAnimated": false,
-      "stickers": [
-        {
-          "id": "remote_st_1797769611075",
-          "packId": "pack_love_with_love_1797769611075",
-          "fileName": "st_1797769611075.webp",
-          "repoPath": "stickers\/pack_love_with_love_1797769611075\/st_1797769611075.webp",
-          "title": "test",
-          "emojis": [
-            "😍"
-          ],
-          "keywords": [],
-          "isAnimated": false
-        }
-      ]
-    },
-    {
       "identifier": "kissing_pack",
       "categoryId": "kissing_romance",
       "name": "Kissing Sticker Pack",
