@@ -7,7 +7,9 @@
       "subtitle": "Heljsuhd hlwueuue hoUhshs josuuss",
       "shortLabel": "Romentic S",
       "bannerRepoPath": "categories\/cat_romentic_seductive_1797773308394\/banner.jpg",
-      "displayOrder": 1
+      "displayOrder": 1,
+      "accentColorHex": "",
+      "iconEmoji": ""
     },
     {
       "id": "cat_test_1797773455846",
@@ -15,7 +17,9 @@
       "subtitle": "geys",
       "shortLabel": "test",
       "bannerRepoPath": "categories\/cat_test_1797773455846\/banner.jpg",
-      "displayOrder": 2
+      "displayOrder": 2,
+      "accentColorHex": "",
+      "iconEmoji": ""
     }
   ],
   "packs": [
@@ -29,6 +33,7 @@
       "trayRepoPath": "stickers\/pack_romentic_kissing_1797773116044\/tray.png",
       "imageDataVersion": "1",
       "isAnimated": false,
+      "displayOrder": -1,
       "stickers": [
         {
           "id": "remote_st_1797773116044",
@@ -140,6 +145,7 @@
       "trayRepoPath": "stickers\/pack_lock_mood_1797773308394\/tray.png",
       "imageDataVersion": "1",
       "isAnimated": false,
+      "displayOrder": -1,
       "stickers": [
         {
           "id": "remote_st_1797773308394",
@@ -273,6 +279,7 @@
       "trayRepoPath": "stickers\/pack_hed_1797773455846\/tray.png",
       "imageDataVersion": "1",
       "isAnimated": false,
+      "displayOrder": -1,
       "stickers": [
         {
           "id": "remote_st_1797773455846",
@@ -289,5 +296,20 @@
       ]
     }
   ],
-  "gifs": []
+  "gifs": [
+    {
+      "id": "remote_gif_1797776511148",
+      "folderName": "gifs",
+      "fileName": "gif_1797776511148.gif",
+      "repoPath": "gifs\/gif_1797776511148.gif",
+      "title": "nc",
+      "moodTag": "Romance",
+      "emojis": [
+        "😍"
+      ],
+      "keywords": [],
+      "isPopular": false,
+      "displayOrder": -1
+    }
+  ]
 }
