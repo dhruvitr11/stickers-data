@@ -6,7 +6,8 @@
       "title": "Love 💗",
       "subtitle": "Spending time with love for every",
       "shortLabel": "Love 💗",
-      "bannerRepoPath": ""
+      "bannerRepoPath": "",
+      "displayOrder": 1
     }
   ],
   "packs": [
