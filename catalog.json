@@ -2,16 +2,6 @@
   "version": 1,
   "categories": [
     {
-      "id": "cat_test_1797773455846",
-      "title": "test",
-      "subtitle": "geys",
-      "shortLabel": "test",
-      "bannerRepoPath": "categories\/cat_test_1797773455846\/banner.jpg",
-      "displayOrder": 2,
-      "accentColorHex": "",
-      "iconEmoji": ""
-    },
-    {
       "id": "cat_testv_1797781360724",
       "title": "testv",
       "subtitle": "ghshsbss dhdjjs ehd",
