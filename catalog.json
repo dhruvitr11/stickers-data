@@ -3,32 +3,6 @@
   "categories": [],
   "packs": [
     {
-      "identifier": "pack_hed_1797773455846",
-      "categoryId": "cat_test_1797773455846",
-      "name": "hed",
-      "publisher": "Sticker Mint",
-      "tagline": "jdud",
-      "trayIconFile": "tray.png",
-      "trayRepoPath": "stickers\/pack_hed_1797773455846\/tray.png",
-      "imageDataVersion": "1",
-      "isAnimated": false,
-      "displayOrder": -1,
-      "stickers": [
-        {
-          "id": "remote_st_1797773455846",
-          "packId": "pack_hed_1797773455846",
-          "fileName": "st_1797773455846.webp",
-          "repoPath": "stickers\/pack_hed_1797773455846\/st_1797773455846.webp",
-          "title": "car",
-          "emojis": [
-            "😍"
-          ],
-          "keywords": [],
-          "isAnimated": false
-        }
-      ]
-    },
-    {
       "identifier": "pack_hshs_1797781360724",
       "categoryId": "cat_testv_1797781360724",
       "name": "hshs",
