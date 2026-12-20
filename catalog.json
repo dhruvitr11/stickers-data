@@ -155,6 +155,20 @@
       "keywords": [],
       "isPopular": false,
       "displayOrder": -1
+    },
+    {
+      "id": "remote_gif_1797784259465",
+      "folderName": "gifs",
+      "fileName": "gif_1797784259465.gif",
+      "repoPath": "gifs\/gif_1797784259465.gif",
+      "title": "new",
+      "moodTag": "Moods",
+      "emojis": [
+        "😍"
+      ],
+      "keywords": [],
+      "isPopular": true,
+      "displayOrder": 1
     }
   ]
 }
