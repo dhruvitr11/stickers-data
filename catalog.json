@@ -35,6 +35,55 @@
           "isAnimated": false
         }
       ]
+    },
+    {
+      "identifier": "kissing_pack",
+      "categoryId": "kissing_romance",
+      "name": "Kissing Sticker Pack",
+      "publisher": "StickerMint Studio",
+      "tagline": "Romantic couple kisses & tender embraces",
+      "trayIconFile": "tray_kissing_pack.png",
+      "trayRepoPath": "",
+      "imageDataVersion": "2",
+      "isAnimated": false,
+      "stickers": [
+        {
+          "id": "remote_st_1797772168255",
+          "packId": "kissing_pack",
+          "fileName": "st_1797772168255.webp",
+          "repoPath": "stickers\/kissing_pack\/st_1797772168255.webp",
+          "title": "Veda",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1797772168256",
+          "packId": "kissing_pack",
+          "fileName": "st_1797772168256.webp",
+          "repoPath": "stickers\/kissing_pack\/st_1797772168256.webp",
+          "title": "Veda j ra",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1797772168257",
+          "packId": "kissing_pack",
+          "fileName": "st_1797772168257.webp",
+          "repoPath": "stickers\/kissing_pack\/st_1797772168257.webp",
+          "title": "s",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        }
+      ]
     }
   ],
   "gifs": []
