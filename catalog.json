@@ -1,7 +1,106 @@
 {
   "version": 1,
   "categories": [],
-  "packs": [],
+  "packs": [
+    {
+      "identifier": "pack_what_you_do_1797782670684",
+      "categoryId": "adult_moods_cat",
+      "name": "What you do 😏",
+      "publisher": "Sticker Mint",
+      "tagline": "Things",
+      "trayIconFile": "tray.png",
+      "trayRepoPath": "stickers\/pack_what_you_do_1797782670684\/tray.png",
+      "imageDataVersion": "1",
+      "isAnimated": false,
+      "displayOrder": 1,
+      "stickers": [
+        {
+          "id": "remote_st_1797782670684",
+          "packId": "pack_what_you_do_1797782670684",
+          "fileName": "st_1797782670684.webp",
+          "repoPath": "stickers\/pack_what_you_do_1797782670684\/st_1797782670684.webp",
+          "title": "kiss",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1797782670685",
+          "packId": "pack_what_you_do_1797782670684",
+          "fileName": "st_1797782670685.webp",
+          "repoPath": "stickers\/pack_what_you_do_1797782670684\/st_1797782670685.webp",
+          "title": "hug",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1797782670686",
+          "packId": "pack_what_you_do_1797782670684",
+          "fileName": "st_1797782670686.webp",
+          "repoPath": "stickers\/pack_what_you_do_1797782670684\/st_1797782670686.webp",
+          "title": "seen you want",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1797782670687",
+          "packId": "pack_what_you_do_1797782670684",
+          "fileName": "st_1797782670687.webp",
+          "repoPath": "stickers\/pack_what_you_do_1797782670684\/st_1797782670687.webp",
+          "title": "cute hug",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1797782670688",
+          "packId": "pack_what_you_do_1797782670684",
+          "fileName": "st_1797782670688.webp",
+          "repoPath": "stickers\/pack_what_you_do_1797782670684\/st_1797782670688.webp",
+          "title": "thats why",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1797782670689",
+          "packId": "pack_what_you_do_1797782670684",
+          "fileName": "st_1797782670689.webp",
+          "repoPath": "stickers\/pack_what_you_do_1797782670684\/st_1797782670689.webp",
+          "title": "kiss",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1797782670690",
+          "packId": "pack_what_you_do_1797782670684",
+          "fileName": "st_1797782670690.webp",
+          "repoPath": "stickers\/pack_what_you_do_1797782670684\/st_1797782670690.webp",
+          "title": "tide do",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        }
+      ]
+    }
+  ],
   "gifs": [
     {
       "id": "remote_gif_1797782397455",
