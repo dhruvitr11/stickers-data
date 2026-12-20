@@ -324,6 +324,20 @@
       "keywords": [],
       "isPopular": false,
       "displayOrder": 1
+    },
+    {
+      "id": "remote_gif_1797776906992",
+      "folderName": "gifs",
+      "fileName": "gif_1797776906992.gif",
+      "repoPath": "gifs\/gif_1797776906992.gif",
+      "title": "br",
+      "moodTag": "Romance",
+      "emojis": [
+        "😍"
+      ],
+      "keywords": [],
+      "isPopular": false,
+      "displayOrder": -1
     }
   ]
 }
