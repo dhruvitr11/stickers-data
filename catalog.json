@@ -1,15 +1,6 @@
 {
   "version": 1,
-  "categories": [
-    {
-      "id": "cat_love_1797769611075",
-      "title": "Love 💗",
-      "subtitle": "Spending time with love for every",
-      "shortLabel": "Love 💗",
-      "bannerRepoPath": "categories\/cat_love_1797769611075\/banner.jpg",
-      "displayOrder": 1
-    }
-  ],
+  "categories": [],
   "packs": [
     {
       "identifier": "pack_love_with_love_1797769611075",
