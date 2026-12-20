@@ -8,6 +8,14 @@
       "shortLabel": "Romentic S",
       "bannerRepoPath": "categories\/cat_romentic_seductive_1797773308394\/banner.jpg",
       "displayOrder": 1
+    },
+    {
+      "id": "cat_test_1797773455846",
+      "title": "test",
+      "subtitle": "geys",
+      "shortLabel": "test",
+      "bannerRepoPath": "categories\/cat_test_1797773455846\/banner.jpg",
+      "displayOrder": 2
     }
   ],
   "packs": [
@@ -247,6 +255,31 @@
           "fileName": "st_1797773308403.webp",
           "repoPath": "stickers\/pack_lock_mood_1797773308394\/st_1797773308403.webp",
           "title": "he",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        }
+      ]
+    },
+    {
+      "identifier": "pack_hed_1797773455846",
+      "categoryId": "cat_test_1797773455846",
+      "name": "hed",
+      "publisher": "Sticker Mint",
+      "tagline": "jdud",
+      "trayIconFile": "tray.png",
+      "trayRepoPath": "stickers\/pack_hed_1797773455846\/tray.png",
+      "imageDataVersion": "1",
+      "isAnimated": false,
+      "stickers": [
+        {
+          "id": "remote_st_1797773455846",
+          "packId": "pack_hed_1797773455846",
+          "fileName": "st_1797773455846.webp",
+          "repoPath": "stickers\/pack_hed_1797773455846\/st_1797773455846.webp",
+          "title": "car",
           "emojis": [
             "😍"
           ],
