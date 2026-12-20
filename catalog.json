@@ -1,17 +1,6 @@
 {
   "version": 1,
-  "categories": [
-    {
-      "id": "cat_testv_1797781360724",
-      "title": "testv",
-      "subtitle": "ghshsbss dhdjjs ehd",
-      "shortLabel": "testv",
-      "bannerRepoPath": "categories\/cat_testv_1797781360724\/banner.jpg",
-      "displayOrder": 2,
-      "accentColorHex": "#0EA5E9",
-      "iconEmoji": "🔥"
-    }
-  ],
+  "categories": [],
   "packs": [
     {
       "identifier": "pack_romentic_kissing_1797773116044",
