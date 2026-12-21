@@ -125,6 +125,104 @@
           "isAnimated": false
         }
       ]
+    },
+    {
+      "identifier": "pack_kiss_your_partner_1797870419138",
+      "categoryId": "kissing_romance",
+      "name": "Kiss your partner",
+      "publisher": "Sticker Mint",
+      "tagline": "New stickers pack",
+      "trayIconFile": "tray.png",
+      "trayRepoPath": "animated\/pack_kiss_your_partner_1797870419138\/tray.png",
+      "imageDataVersion": "1",
+      "isAnimated": true,
+      "displayOrder": 1,
+      "stickers": [
+        {
+          "id": "remote_st_1797870419138",
+          "packId": "pack_kiss_your_partner_1797870419138",
+          "fileName": "st_1797870419138.webp",
+          "repoPath": "animated\/pack_kiss_your_partner_1797870419138\/st_1797870419138.webp",
+          "title": "Frendship kiss",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": true
+        },
+        {
+          "id": "remote_st_1797870419139",
+          "packId": "pack_kiss_your_partner_1797870419138",
+          "fileName": "st_1797870419139.webp",
+          "repoPath": "animated\/pack_kiss_your_partner_1797870419138\/st_1797870419139.webp",
+          "title": "Love me like you do",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": true
+        },
+        {
+          "id": "remote_st_1797870419140",
+          "packId": "pack_kiss_your_partner_1797870419138",
+          "fileName": "st_1797870419140.webp",
+          "repoPath": "animated\/pack_kiss_your_partner_1797870419138\/st_1797870419140.webp",
+          "title": "Romentic kiss",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": true
+        },
+        {
+          "id": "remote_st_1797870419141",
+          "packId": "pack_kiss_your_partner_1797870419138",
+          "fileName": "st_1797870419141.webp",
+          "repoPath": "animated\/pack_kiss_your_partner_1797870419138\/st_1797870419141.webp",
+          "title": "Kiss catch",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": true
+        },
+        {
+          "id": "remote_st_1797870419142",
+          "packId": "pack_kiss_your_partner_1797870419138",
+          "fileName": "st_1797870419142.webp",
+          "repoPath": "animated\/pack_kiss_your_partner_1797870419138\/st_1797870419142.webp",
+          "title": "Tide kiss",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": true
+        },
+        {
+          "id": "remote_st_1797870419143",
+          "packId": "pack_kiss_your_partner_1797870419138",
+          "fileName": "st_1797870419143.webp",
+          "repoPath": "animated\/pack_kiss_your_partner_1797870419138\/st_1797870419143.webp",
+          "title": "Slow kiss",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": true
+        },
+        {
+          "id": "remote_st_1797870419144",
+          "packId": "pack_kiss_your_partner_1797870419138",
+          "fileName": "st_1797870419144.webp",
+          "repoPath": "animated\/pack_kiss_your_partner_1797870419138\/st_1797870419144.webp",
+          "title": "Kiss me",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": true
+        }
+      ]
     }
   ],
   "gifs": [
