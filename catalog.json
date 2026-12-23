@@ -239,6 +239,22 @@
       "keywords": [],
       "isPopular": true,
       "displayOrder": 1
+    },
+    {
+      "id": "remote_gif_1797997764209",
+      "folderName": "gifs",
+      "fileName": "gif_1797997764209.gif",
+      "repoPath": "gifs\/gif_1797997764209.gif",
+      "title": "Flirty Eye 👀",
+      "moodTag": "Moods",
+      "emojis": [
+        "👀"
+      ],
+      "keywords": [
+        "flirty eye"
+      ],
+      "isPopular": false,
+      "displayOrder": 1
     }
   ]
 }
