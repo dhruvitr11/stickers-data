@@ -13,6 +13,7 @@
       "imageDataVersion": "1",
       "isAnimated": false,
       "displayOrder": 1,
+      "dailyUnlockDay": -1,
       "stickers": [
         {
           "id": "remote_st_1797782670684",
@@ -101,32 +102,6 @@
       ]
     },
     {
-      "identifier": "kissing_pack",
-      "categoryId": "kissing_romance",
-      "name": "Kissing Sticker Pack",
-      "publisher": "StickerMint Studio",
-      "tagline": "Romantic couple kisses & tender embraces",
-      "trayIconFile": "tray_kissing_pack.png",
-      "trayRepoPath": "",
-      "imageDataVersion": "2",
-      "isAnimated": false,
-      "displayOrder": -1,
-      "stickers": [
-        {
-          "id": "remote_st_1797783239649",
-          "packId": "kissing_pack",
-          "fileName": "st_1797783239649.webp",
-          "repoPath": "stickers\/kissing_pack\/st_1797783239649.webp",
-          "title": "Jeff",
-          "emojis": [
-            "😍"
-          ],
-          "keywords": [],
-          "isAnimated": false
-        }
-      ]
-    },
-    {
       "identifier": "pack_kiss_your_partner_1797870419138",
       "categoryId": "kissing_romance",
       "name": "Kiss your partner",
@@ -137,6 +112,7 @@
       "imageDataVersion": "1",
       "isAnimated": true,
       "displayOrder": 1,
+      "dailyUnlockDay": -1,
       "stickers": [
         {
           "id": "remote_st_1797870419138",
