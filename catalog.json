@@ -199,6 +199,33 @@
           "isAnimated": true
         }
       ]
+    },
+    {
+      "identifier": "pack_z_dns_1798365798020",
+      "categoryId": "kissing_romance",
+      "name": "z dns",
+      "publisher": "Sticker Mint",
+      "tagline": "New stickers pack",
+      "trayIconFile": "tray.png",
+      "trayRepoPath": "stickers\/pack_z_dns_1798365798020\/tray.png",
+      "imageDataVersion": "1",
+      "isAnimated": false,
+      "displayOrder": -1,
+      "dailyUnlockDay": 1,
+      "stickers": [
+        {
+          "id": "remote_st_1798365798020",
+          "packId": "pack_z_dns_1798365798020",
+          "fileName": "st_1798365798020.webp",
+          "repoPath": "stickers\/pack_z_dns_1798365798020\/st_1798365798020.webp",
+          "title": "jcc",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        }
+      ]
     }
   ],
   "gifs": [
