@@ -199,33 +199,6 @@
           "isAnimated": true
         }
       ]
-    },
-    {
-      "identifier": "kissing_pack",
-      "categoryId": "kissing_romance",
-      "name": "Kissing Sticker Pack",
-      "publisher": "StickerMint Studio",
-      "tagline": "Romantic couple kisses & tender embraces",
-      "trayIconFile": "tray_kissing_pack.png",
-      "trayRepoPath": "",
-      "imageDataVersion": "2",
-      "isAnimated": false,
-      "displayOrder": -1,
-      "dailyUnlockDay": -1,
-      "stickers": [
-        {
-          "id": "remote_st_1798364672446",
-          "packId": "kissing_pack",
-          "fileName": "st_1798364672446.webp",
-          "repoPath": "stickers\/kissing_pack\/st_1798364672446.webp",
-          "title": "bee",
-          "emojis": [
-            "😍"
-          ],
-          "keywords": [],
-          "isAnimated": false
-        }
-      ]
     }
   ],
   "gifs": [
