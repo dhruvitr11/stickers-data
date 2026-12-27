@@ -199,33 +199,6 @@
           "isAnimated": true
         }
       ]
-    },
-    {
-      "identifier": "pack_hij_1798365858996",
-      "categoryId": "kissing_romance",
-      "name": "hij",
-      "publisher": "Sticker Mint",
-      "tagline": "New stickers pack",
-      "trayIconFile": "tray.png",
-      "trayRepoPath": "stickers\/pack_hij_1798365858996\/tray.png",
-      "imageDataVersion": "1",
-      "isAnimated": false,
-      "displayOrder": -1,
-      "dailyUnlockDay": 2,
-      "stickers": [
-        {
-          "id": "remote_st_1798365858996",
-          "packId": "pack_hij_1798365858996",
-          "fileName": "st_1798365858996.webp",
-          "repoPath": "stickers\/pack_hij_1798365858996\/st_1798365858996.webp",
-          "title": "fkd",
-          "emojis": [
-            "😍"
-          ],
-          "keywords": [],
-          "isAnimated": false
-        }
-      ]
     }
   ],
   "gifs": [
