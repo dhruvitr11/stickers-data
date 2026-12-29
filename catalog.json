@@ -348,6 +348,140 @@
           "isAnimated": false
         }
       ]
+    },
+    {
+      "identifier": "pack_anime_queens_1798532327996",
+      "categoryId": "cat_anime_crush_1798531482237",
+      "name": "Anime Queens",
+      "publisher": "Sticker Mint",
+      "tagline": "Sweet Expressions, Lovely Reactions & Endless Cuteness! 💕",
+      "trayIconFile": "tray.png",
+      "trayRepoPath": "stickers\/pack_anime_queens_1798532327996\/tray.png",
+      "imageDataVersion": "1",
+      "isAnimated": false,
+      "displayOrder": 2,
+      "stickers": [
+        {
+          "id": "remote_st_1798532327996",
+          "packId": "pack_anime_queens_1798532327996",
+          "fileName": "st_1798532327996.webp",
+          "repoPath": "stickers\/pack_anime_queens_1798532327996\/st_1798532327996.webp",
+          "title": "Come Here ❤️",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1798532327997",
+          "packId": "pack_anime_queens_1798532327996",
+          "fileName": "st_1798532327997.webp",
+          "repoPath": "stickers\/pack_anime_queens_1798532327996\/st_1798532327997.webp",
+          "title": "Blushing Beauty 🥰",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1798532327998",
+          "packId": "pack_anime_queens_1798532327996",
+          "fileName": "st_1798532327998.webp",
+          "repoPath": "stickers\/pack_anime_queens_1798532327996\/st_1798532327998.webp",
+          "title": "Pretty Please 🥺",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1798532327999",
+          "packId": "pack_anime_queens_1798532327996",
+          "fileName": "st_1798532327999.webp",
+          "repoPath": "stickers\/pack_anime_queens_1798532327996\/st_1798532327999.webp",
+          "title": "Love Struck 💗",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1798532328000",
+          "packId": "pack_anime_queens_1798532327996",
+          "fileName": "st_1798532328000.webp",
+          "repoPath": "stickers\/pack_anime_queens_1798532327996\/st_1798532328000.webp",
+          "title": "Sweet Dreams 🌙",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1798532328001",
+          "packId": "pack_anime_queens_1798532327996",
+          "fileName": "st_1798532328001.webp",
+          "repoPath": "stickers\/pack_anime_queens_1798532327996\/st_1798532328001.webp",
+          "title": "Oopsie! 🙈",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1798532328002",
+          "packId": "pack_anime_queens_1798532327996",
+          "fileName": "st_1798532328002.webp",
+          "repoPath": "stickers\/pack_anime_queens_1798532327996\/st_1798532328002.webp",
+          "title": "Sweet Vibes",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1798532328003",
+          "packId": "pack_anime_queens_1798532327996",
+          "fileName": "st_1798532328003.webp",
+          "repoPath": "stickers\/pack_anime_queens_1798532327996\/st_1798532328003.webp",
+          "title": "Naughty Smile 😉",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1798532328004",
+          "packId": "pack_anime_queens_1798532327996",
+          "fileName": "st_1798532328004.webp",
+          "repoPath": "stickers\/pack_anime_queens_1798532327996\/st_1798532328004.webp",
+          "title": "Kiss Attack 😘",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1798532328005",
+          "packId": "pack_anime_queens_1798532327996",
+          "fileName": "st_1798532328005.webp",
+          "repoPath": "stickers\/pack_anime_queens_1798532327996\/st_1798532328005.webp",
+          "title": "Feeling Lovely 💕",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [],
+          "isAnimated": false
+        }
+      ]
     }
   ],
   "gifs": [
