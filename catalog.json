@@ -1,6 +1,17 @@
 {
   "version": 1,
-  "categories": [],
+  "categories": [
+    {
+      "id": "cat_anime_crush_1798531482237",
+      "title": "Anime Crush ❤️",
+      "subtitle": "Cute & Flirty Expressions\nWaifu Love Pack",
+      "shortLabel": "Anime Crus",
+      "bannerRepoPath": "categories\/cat_anime_crush_1798531482237\/banner.jpg",
+      "displayOrder": 1,
+      "accentColorHex": "#EA7600",
+      "iconEmoji": "💕"
+    }
+  ],
   "packs": [
     {
       "identifier": "pack_what_you_do_1797782670684",
@@ -13,7 +24,6 @@
       "imageDataVersion": "1",
       "isAnimated": false,
       "displayOrder": 1,
-      "dailyUnlockDay": -1,
       "stickers": [
         {
           "id": "remote_st_1797782670684",
@@ -112,7 +122,6 @@
       "imageDataVersion": "1",
       "isAnimated": true,
       "displayOrder": 1,
-      "dailyUnlockDay": -1,
       "stickers": [
         {
           "id": "remote_st_1797870419138",
@@ -197,6 +206,146 @@
           ],
           "keywords": [],
           "isAnimated": true
+        }
+      ]
+    },
+    {
+      "identifier": "pack_anime_girl_collection_1798531482237",
+      "categoryId": "cat_anime_crush_1798531482237",
+      "name": "Anime Girl Collection",
+      "publisher": "Sticker Mint",
+      "tagline": "💕 Cute Looks, Flirty Vibes & Endless Expressions!",
+      "trayIconFile": "tray.png",
+      "trayRepoPath": "stickers\/pack_anime_girl_collection_1798531482237\/tray.png",
+      "imageDataVersion": "1",
+      "isAnimated": false,
+      "displayOrder": 1,
+      "stickers": [
+        {
+          "id": "remote_st_1798531482237",
+          "packId": "pack_anime_girl_collection_1798531482237",
+          "fileName": "st_1798531482237.webp",
+          "repoPath": "stickers\/pack_anime_girl_collection_1798531482237\/st_1798531482237.webp",
+          "title": "Pretty Please",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [
+            "milfy"
+          ],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1798531482238",
+          "packId": "pack_anime_girl_collection_1798531482237",
+          "fileName": "st_1798531482238.webp",
+          "repoPath": "stickers\/pack_anime_girl_collection_1798531482237\/st_1798531482238.webp",
+          "title": "Hey Handsome!",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [
+            "milfy"
+          ],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1798531482239",
+          "packId": "pack_anime_girl_collection_1798531482237",
+          "fileName": "st_1798531482239.webp",
+          "repoPath": "stickers\/pack_anime_girl_collection_1798531482237\/st_1798531482239.webp",
+          "title": "Oh My God!",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [
+            "milfy"
+          ],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1798531482240",
+          "packId": "pack_anime_girl_collection_1798531482237",
+          "fileName": "st_1798531482240.webp",
+          "repoPath": "stickers\/pack_anime_girl_collection_1798531482237\/st_1798531482240.webp",
+          "title": "Hugs & Kisses",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [
+            "milfy"
+          ],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1798531482241",
+          "packId": "pack_anime_girl_collection_1798531482237",
+          "fileName": "st_1798531482241.webp",
+          "repoPath": "stickers\/pack_anime_girl_collection_1798531482237\/st_1798531482241.webp",
+          "title": "Blushing Hard",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [
+            "milfy"
+          ],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1798531482242",
+          "packId": "pack_anime_girl_collection_1798531482237",
+          "fileName": "st_1798531482242.webp",
+          "repoPath": "stickers\/pack_anime_girl_collection_1798531482237\/st_1798531482242.webp",
+          "title": "Love Mood",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [
+            "milfy"
+          ],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1798531482243",
+          "packId": "pack_anime_girl_collection_1798531482237",
+          "fileName": "st_1798531482243.webp",
+          "repoPath": "stickers\/pack_anime_girl_collection_1798531482237\/st_1798531482243.webp",
+          "title": "Miss You 💗",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [
+            "milfy"
+          ],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1798531482244",
+          "packId": "pack_anime_girl_collection_1798531482237",
+          "fileName": "st_1798531482244.webp",
+          "repoPath": "stickers\/pack_anime_girl_collection_1798531482237\/st_1798531482244.webp",
+          "title": "My Crush",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [
+            "milfy"
+          ],
+          "isAnimated": false
+        },
+        {
+          "id": "remote_st_1798531482245",
+          "packId": "pack_anime_girl_collection_1798531482237",
+          "fileName": "st_1798531482245.webp",
+          "repoPath": "stickers\/pack_anime_girl_collection_1798531482237\/st_1798531482245.webp",
+          "title": "So Cute!",
+          "emojis": [
+            "😍"
+          ],
+          "keywords": [
+            "milfy"
+          ],
+          "isAnimated": false
         }
       ]
     }
