@@ -10,6 +10,16 @@
       "displayOrder": 1,
       "accentColorHex": "#EA7600",
       "iconEmoji": "💕"
+    },
+    {
+      "id": "cat_tiktok_girls_1798872749518",
+      "title": "TikTok Girls",
+      "subtitle": "Trending, Cute & Stylish Girl Reactions",
+      "shortLabel": "TikTok Gir",
+      "bannerRepoPath": "categories\/cat_tiktok_girls_1798872749518\/banner.jpg",
+      "displayOrder": -1,
+      "accentColorHex": "#DB2777",
+      "iconEmoji": "🔥"
     }
   ],
   "packs": [
@@ -480,6 +490,160 @@
           ],
           "keywords": [],
           "isAnimated": false
+        }
+      ]
+    },
+    {
+      "identifier": "pack_tiktok_girls_viral_stick_1798872749518",
+      "categoryId": "cat_tiktok_girls_1798872749518",
+      "name": "TikTok Girls – Viral Stickers",
+      "publisher": "Sticker Mint",
+      "tagline": "Cute Vibes, Trendy Looks & Viral Reactions! 💖",
+      "trayIconFile": "tray.png",
+      "trayRepoPath": "animated\/pack_tiktok_girls_viral_stick_1798872749518\/tray.png",
+      "imageDataVersion": "1",
+      "isAnimated": true,
+      "displayOrder": 1,
+      "stickers": [
+        {
+          "id": "remote_st_1798872749518",
+          "packId": "pack_tiktok_girls_viral_stick_1798872749518",
+          "fileName": "st_1798872749518.webp",
+          "repoPath": "animated\/pack_tiktok_girls_viral_stick_1798872749518\/st_1798872749518.webp",
+          "title": "Hey Bestie 💕",
+          "emojis": [
+            "🫟"
+          ],
+          "keywords": [
+            "tiktop"
+          ],
+          "isAnimated": true
+        },
+        {
+          "id": "remote_st_1798872749519",
+          "packId": "pack_tiktok_girls_viral_stick_1798872749518",
+          "fileName": "st_1798872749519.webp",
+          "repoPath": "animated\/pack_tiktok_girls_viral_stick_1798872749518\/st_1798872749519.webp",
+          "title": "TikTok Queen 👑",
+          "emojis": [
+            "🫟"
+          ],
+          "keywords": [
+            "tiktop"
+          ],
+          "isAnimated": true
+        },
+        {
+          "id": "remote_st_1798872749520",
+          "packId": "pack_tiktok_girls_viral_stick_1798872749518",
+          "fileName": "st_1798872749520.webp",
+          "repoPath": "animated\/pack_tiktok_girls_viral_stick_1798872749518\/st_1798872749520.webp",
+          "title": "Feeling Fabulous ✨",
+          "emojis": [
+            "🫟"
+          ],
+          "keywords": [
+            "tiktop"
+          ],
+          "isAnimated": true
+        },
+        {
+          "id": "remote_st_1798872749521",
+          "packId": "pack_tiktok_girls_viral_stick_1798872749518",
+          "fileName": "st_1798872749521.webp",
+          "repoPath": "animated\/pack_tiktok_girls_viral_stick_1798872749518\/st_1798872749521.webp",
+          "title": "Cute Smile 🥰",
+          "emojis": [
+            "🫟"
+          ],
+          "keywords": [
+            "tiktop"
+          ],
+          "isAnimated": true
+        },
+        {
+          "id": "remote_st_1798872749522",
+          "packId": "pack_tiktok_girls_viral_stick_1798872749518",
+          "fileName": "st_1798872749522.webp",
+          "repoPath": "animated\/pack_tiktok_girls_viral_stick_1798872749518\/st_1798872749522.webp",
+          "title": "Love You Babe ❤️",
+          "emojis": [
+            "🫟"
+          ],
+          "keywords": [
+            "tiktop"
+          ],
+          "isAnimated": true
+        },
+        {
+          "id": "remote_st_1798872749523",
+          "packId": "pack_tiktok_girls_viral_stick_1798872749518",
+          "fileName": "st_1798872749523.webp",
+          "repoPath": "animated\/pack_tiktok_girls_viral_stick_1798872749518\/st_1798872749523.webp",
+          "title": "Sassy Mood 😎",
+          "emojis": [
+            "🫟"
+          ],
+          "keywords": [
+            "tiktop"
+          ],
+          "isAnimated": true
+        },
+        {
+          "id": "remote_st_1798872749524",
+          "packId": "pack_tiktok_girls_viral_stick_1798872749518",
+          "fileName": "st_1798872749524.webp",
+          "repoPath": "animated\/pack_tiktok_girls_viral_stick_1798872749518\/st_1798872749524.webp",
+          "title": "Blush Blush 🙈",
+          "emojis": [
+            "🫟"
+          ],
+          "keywords": [
+            "tiktop"
+          ],
+          "isAnimated": true
+        },
+        {
+          "id": "remote_st_1798872749525",
+          "packId": "pack_tiktok_girls_viral_stick_1798872749518",
+          "fileName": "st_1798872749525.webp",
+          "repoPath": "animated\/pack_tiktok_girls_viral_stick_1798872749518\/st_1798872749525.webp",
+          "title": "Wink & Slay 😉",
+          "emojis": [
+            "🫟"
+          ],
+          "keywords": [
+            "tiktop"
+          ],
+          "isAnimated": true
+        },
+        {
+          "id": "remote_st_1798872749526",
+          "packId": "pack_tiktok_girls_viral_stick_1798872749518",
+          "fileName": "st_1798872749526.webp",
+          "repoPath": "animated\/pack_tiktok_girls_viral_stick_1798872749518\/st_1798872749526.webp",
+          "title": "Good Vibes Only 🌸",
+          "emojis": [
+            "🫟"
+          ],
+          "keywords": [
+            "tiktop"
+          ],
+          "isAnimated": true
+        },
+        {
+          "id": "remote_st_1798872749527",
+          "packId": "pack_tiktok_girls_viral_stick_1798872749518",
+          "fileName": "st_1798872749527.webp",
+          "repoPath": "animated\/pack_tiktok_girls_viral_stick_1798872749518\/st_1798872749527.webp",
+          "title": "TikTok Diva 💋",
+          "emojis": [
+            "🫟"
+          ],
+          "keywords": [
+            "tiktop"
+          ],
+          "isAnimated": true
         }
       ]
     }
