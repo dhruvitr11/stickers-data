@@ -215,9 +215,9 @@
       "tagline": "💕 Cute Looks, Flirty Vibes & Endless Expressions!",
       "trayIconFile": "tray.png",
       "trayRepoPath": "stickers\/pack_anime_girl_collection_1798531482237\/tray.png",
-      "imageDataVersion": "2",
+      "imageDataVersion": "3",
       "isAnimated": false,
-      "displayOrder": 1,
+      "displayOrder": -1,
       "stickers": [
         {
           "id": "remote_st_1798531482237",
